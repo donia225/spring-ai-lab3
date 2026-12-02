@@ -12,7 +12,7 @@ générées et exposer les fonctionnalités à travers une API REST.
 - Java
 - Spring Boot
 - Spring AI
-- Ollama
+- Ollama (modèle Qwen 2.5 3B)
 - Maven
 - Postman
 - Jackson
