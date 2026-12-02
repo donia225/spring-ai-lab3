@@ -60,6 +60,7 @@ J'ai créé une classe GlobalExceptionHandler pour gérer les messages d'erreur 
 ### Compétences acquises
 
 Dans ce lab, j'ai appris à transformer les réponses d'un LLM en objets Java et à créer des records pour modéliser un QCM. J'ai également défini une énumération Difficulty pour les niveaux de difficulté, configuré le ChatClient pour obtenir des réponses au format JSON, implémenté le service de génération et appliqué des contraintes de validation.
+
 Enfin, j'ai exposé ces fonctionnalités à travers un endpoint REST et testé l'API avec Postman.
 
 
