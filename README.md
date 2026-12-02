@@ -53,5 +53,17 @@ Le contrôleur QuizController expose l'endpoint /api/quiz/generate, qui reçoit 
 
 J'ai créé une classe GlobalExceptionHandler pour gérer les messages d'erreur de l'application et les rendre clairs, lisibles et uniformes.
 
+### Test l'API avec Postman
+
+<img width="1457" height="892" alt="quiz-test" src="https://github.com/user-attachments/assets/77f70cca-bf64-4097-bbbe-03ff865e806c" />
+
+### Compétences acquises
+
+Dans ce lab, j'ai appris à transformer les réponses d'un LLM en objets Java et à créer des records pour modéliser un QCM. J'ai également défini une énumération Difficulty pour les niveaux de difficulté, configuré le ChatClient pour obtenir des réponses au format JSON, implémenté le service de génération et appliqué des contraintes de validation.
+Enfin, j'ai exposé ces fonctionnalités à travers un endpoint REST et testé l'API avec Postman.
+
+
+
+
 
 
